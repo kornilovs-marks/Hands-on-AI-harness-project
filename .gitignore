@@ -2,3 +2,14 @@ node_modules/
 dist/
 .env
 .env.*
+.github
+.accelerator/
+.claude
+docs/
+requirements/
+.mcp.json
+.vscode/mcp.json
+.vscode/settings.json
+USAGE-GUIDE.md
+accelerator/
+.accelerator/usage/
