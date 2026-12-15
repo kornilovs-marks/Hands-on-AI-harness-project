@@ -11,6 +11,7 @@ const headers = {
 };
 
 export default defineConfig({
+  base: "/Hands-on-AI-harness-project/",
   server: { headers },
   preview: { headers },
 });
